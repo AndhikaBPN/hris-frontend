@@ -443,8 +443,11 @@ function buildSessionCard(label, faceImg, timeStr, status, lat, lng, isClockOut)
   // Status badge
   var statusHtml = '';
   if (status) {
-    var cls = status === 'valid' ? 'dm-status-valid' : 'dm-status-invalid';
-    statusHtml = '<span class="' + cls + '">' + (status === 'valid' ? '✅ Valid' : '❌ Invalid') + '</span>';
+    var cls, label;
+    if (status === 'valid')   { cls = 'dm-status-valid';   label = '✅ Valid'; }
+    else if (status === 'late')    { cls = 'dm-status-late';    label = '⏰ Late'; }
+    else                           { cls = 'dm-status-invalid'; label = '❌ Invalid'; }
+    statusHtml = '<span class="' + cls + '">' + label + '</span>';
   } else if (isClockOut && !timeStr) {
     statusHtml = '<span class="dm-status-empty">—</span>';
   }

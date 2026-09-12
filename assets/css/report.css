@@ -220,6 +220,7 @@
 }
 .dm-status-valid   { display:inline-block; padding:2px 8px; border-radius:99px; font-size:11px; font-weight:600; background:#e8f5ec; color:#2e7d4f; }
 .dm-status-invalid { display:inline-block; padding:2px 8px; border-radius:99px; font-size:11px; font-weight:600; background:#fdecea; color:#c0392b; }
+.dm-status-late    { display:inline-block; padding:2px 8px; border-radius:99px; font-size:11px; font-weight:600; background:#fff8e1; color:#b06000; }
 .dm-status-empty   { display:inline-block; padding:2px 8px; border-radius:99px; font-size:11px; font-weight:600; background:#f0f2f5; color:#7a8fa0; }
 .dm-face-wrap {
   width: 100%; aspect-ratio: 1;
